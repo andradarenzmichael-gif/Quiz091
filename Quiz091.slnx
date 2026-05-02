@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Person.cs" />
+  </Folder>
+  <Project Path="Quiz091/Quiz091.csproj" />
+</Solution>
